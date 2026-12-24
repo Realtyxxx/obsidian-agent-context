@@ -1,0 +1,10 @@
+{
+  "id": "agent-context",
+  "name": "Agent Context",
+  "version": "2.0.0",
+  "minAppVersion": "1.2.0",
+  "description": "Copy Canvas groups, nodes, edges, images, and Markdown selections as structured context for AI agents.",
+  "author": "Realtyxxx",
+  "authorUrl": "https://github.com/Realtyxxx",
+  "isDesktopOnly": true
+}
